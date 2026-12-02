@@ -157,6 +157,8 @@ Business Model, Customer Segment, ACV, Company Stage, Geography ו GTM Motion.
 
 **בהתחלה Benchmark מחליף את הדאטה שחסר. בהמשך, הדאטה שלכם מחליף את ה Benchmark.**
 
+להעמקה במקורות עצמם ובדרך לבחור נתון ייחוס מתאים, ראו [בנצ'מרקים לסטארטאפ: איך לבחור נתוני ייחוס למודל צמיחה](/he/blog/startup-benchmarks/).
+
 ## איך בונים הנחות ל Acquisition?
 
 אחת הטעויות הנפוצות היא להכניס CAC כנתון בודד.
