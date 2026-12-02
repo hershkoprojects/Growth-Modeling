@@ -586,3 +586,4 @@ Benchmarks חשובים במיוחד לסטארטאפ משום שבתחילת ה
 והכלל החשוב ביותר נשאר:
 
 **בהתחלה Benchmark מחליף את הדאטה שחסר. בהמשך, הדאטה שלכם מחליף את ה Benchmark.**
+<!-- redeploy: startup-benchmarks image -->
