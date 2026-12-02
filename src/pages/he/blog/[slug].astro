@@ -24,6 +24,32 @@ const allPosts = await getCollection('blog');
 const hasEnglishVersion = allPosts.some((p) => p.id === `en/${slug}.md` || p.id === `en/${slug}`);
 
 const faqBySlug: Record<string, Array<{ question: string; answer: string }>> = {
+  'startup-benchmarks': [
+    {
+      question: 'מהו Benchmark לסטארטאפ?',
+      answer: 'Benchmark הוא נתון ייחוס מחברות או שווקים דומים, שמשמש לבניית הנחות או להשוואת ביצועים כאשר אין מספיק נתונים פנימיים.',
+    },
+    {
+      question: 'מאיפה אפשר למצוא SaaS Benchmarks?',
+      answer: 'מקורות שימושיים כוללים את ChartMogul, שמבוסס על נתוני Billing בפועל, ואת Aleph × Benchmarkit ו SaaS Capital, שמבוססים על סקרים.',
+    },
+    {
+      question: 'מהו Churn טוב ל SaaS?',
+      answer: 'אין מספר אחד שמתאים לכל SaaS. חשוב להשוות לחברות בעלות Pricing, ARPA, Customer Segment ו Company Stage דומים, ולוודא שמשווים את אותו סוג Churn ואת אותה תקופת מדידה.',
+    },
+    {
+      question: 'איך בוחרים Benchmark ל CAC?',
+      answer: 'כדאי לחפש חברות שדומות לכם מבחינת Customer Segment, ACV, Industry, Geography ו GTM Motion, ואם אפשר לפרק CAC ל Drivers כמו CPC, Conversion ו Sales Efficiency.',
+    },
+    {
+      question: 'כמה מקורות כדאי לבדוק?',
+      answer: 'בדרך כלל שניים או שלושה מקורות איכותיים מספיקים כדי להבין טווח. המטרה היא להבין עד כמה כל מקור רלוונטי, ולא לאסוף כמה שיותר מספרים.',
+    },
+    {
+      question: 'מתי Benchmark כבר לא רלוונטי?',
+      answer: 'כאשר יש מספיק Internal Data יציב ורלוונטי. ככל שה Actuals של החברה הופכים אמינים יותר, הם צריכים לקבל משקל גבוה יותר מה Benchmark החיצוני.',
+    },
+  ],
   'growth-model-assumptions': [
     {
       question: 'מה עושים אם אין בכלל נתונים?',
