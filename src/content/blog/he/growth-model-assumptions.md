@@ -428,6 +428,8 @@ Actual CAC = 420 דולר
 
 **Plan → Actual → Variance → Explanation → Decision → Updated Model**
 
+להעמקה בתהליך הזה, ראו [Actual מול Forecast בסטארטאפ: איך להבין למה התחזית לא התממשה](/he/blog/actual-vs-forecast/).
+
 זו גם אחת הסיבות ש [מודל צמיחה](/he/blog/building-your-first-growth-model/) יכול להפוך לכלי עבודה מתמשך ולא רק למסמך שנבנה בתחילת הדרך.
 
 ## טעויות נפוצות בבניית הנחות
