@@ -24,6 +24,32 @@ const allPosts = await getCollection('blog');
 const hasEnglishVersion = allPosts.some((p) => p.id === `en/${slug}.md` || p.id === `en/${slug}`);
 
 const faqBySlug: Record<string, Array<{ question: string; answer: string }>> = {
+  'actual-vs-forecast': [
+    {
+      question: 'מה ההבדל בין Actual ל Forecast?',
+      answer: 'Actual הוא מה שקרה בפועל. Forecast הוא התחזית למה שצפוי לקרות על בסיס ההנחות והמידע הקיימים.',
+    },
+    {
+      question: 'מה זה Variance?',
+      answer: 'Variance הוא הפער בין Actual לבין Forecast או Plan. המטרה אינה רק למדוד את הפער, אלא להבין איזה Driver יצר אותו.',
+    },
+    {
+      question: 'האם Forecast צריך להשתנות כאשר Actual שונה?',
+      answer: 'לא תמיד. צריך לבדוק אם מדובר בפער חד פעמי או במגמה, אם יש מספיק נתונים והאם ההנחה המקורית עדיין סבירה.',
+    },
+    {
+      question: 'מה ההבדל בין Forecast ל Target?',
+      answer: 'Target הוא התוצאה שהחברה רוצה להשיג. Forecast הוא ההערכה הריאלית ביותר למה שצפוי לקרות לפי המידע הקיים.',
+    },
+    {
+      question: 'באיזו תדירות כדאי להשוות Forecast ל Actual?',
+      answer: 'בחברות צעירות Review חודשי הוא נקודת התחלה טובה. Drivers מהירים כמו Spend, Leads, Pipeline או Conversion יכולים להיבדק גם מדי שבוע.',
+    },
+    {
+      question: 'אילו Metrics כדאי להשוות?',
+      answer: 'לא רק Revenue. כדאי להשוות את ה Drivers המרכזיים של מודל הצמיחה, למשל Traffic, CAC, Conversion, Pipeline, ARPA, Churn, Retention ו Expansion.',
+    },
+  ],
   'startup-benchmarks': [
     {
       question: 'מהו Benchmark לסטארטאפ?',
