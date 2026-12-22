@@ -4,12 +4,12 @@ description: "איך משווים Forecast מול Actual בסטארטאפ, מז�
 pubDate: 2026-12-22
 kind: "מדריך"
 readMins: 15
-image: "/actual-vs-forecast.jpg"
+image: "/actual-vs-forecast.svg"
 imageAlt: "Actual מול Forecast ולמה התחזית לא התממשה"
 draft: false
 ---
 
-![Actual מול Forecast ולמה התחזית לא התממשה](/actual-vs-forecast.jpg)
+![Actual מול Forecast ולמה התחזית לא התממשה](/actual-vs-forecast.svg)
 
 מודל צמיחה לא באמת נבחן ביום שבו מסיימים לבנות אותו.
 
