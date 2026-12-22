@@ -445,6 +445,8 @@ Cohort Churn: 5.2%
 
 **Actual Performance → Forecast**
 
+כאשר מתחילים לצבור נתונים, השלב הבא הוא לא רק לעדכן את המספר אלא להבין למה נוצר הפער. ראו [Actual מול Forecast בסטארטאפ: איך להבין למה התחזית לא התממשה](/he/blog/actual-vs-forecast/).
+
 זה מתחבר ישירות לאופן שבו [מודל צמיחה](/he/blog/building-your-first-growth-model/) צריך להתפתח לאורך זמן.
 
 ## מתי לא כדאי להשתמש ב Benchmark?
